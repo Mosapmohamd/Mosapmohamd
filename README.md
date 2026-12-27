@@ -23,9 +23,9 @@
 
 ### 🚀 Featured Projects
 
-#### 🔹 [Eliara — AI Analytics Platform](https://github.com/Mosapmohamd/Eliara)
-Enterprise, read-only AI analytics platform built for a real production database (378 tables, 464 views, 3.9GB SQLite refreshed from SAP Business One). Two-model LLM architecture — Claude Sonnet as orchestrator, Claude Haiku for governed SQL generation — with hybrid semantic + BM25 retrieval, streaming responses, multi-company isolation, and an anomaly-detection layer for business owners.
-`FastAPI` `Claude API` `Ollama` `SQLite` `Docker` `sentence-transformers`
+#### 🔹 [Dynamic DAG Coding Agent](https://github.com/Mosapmohamd/dynamic-dag-coding-agent)
+Multi-agent software development system, built with Habiba Zain. It breaks a request into a DAG of tasks, generates specialized agents for them, runs independent tasks in parallel in isolated Git worktrees, verifies results before merging, and replans on failure.
+`Python` `FastAPI` `React` `NetworkX` `LiteLLM` `Groq`
 
 #### 🔹 [Pathora — AI Career Assessment Platform](https://github.com/Mosapmohamd/Pathora)
 Graduation project (team of 5, led by me). Full-stack platform that takes a CV/JD, predicts job titles with an LLM, generates personalized exams, and recommends courses — with a dual-provider LLM layer (Ollama locally / Hugging Face API) switchable via config.
